@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/AayushN007/Python-Programming/tree/master/0076-minimum-window-substring) |
 | [0127-word-ladder](https://github.com/AayushN007/Python-Programming/tree/master/0127-word-ladder) |
 | [0141-linked-list-cycle](https://github.com/AayushN007/Python-Programming/tree/master/0141-linked-list-cycle) |
+| [0160-intersection-of-two-linked-lists](https://github.com/AayushN007/Python-Programming/tree/master/0160-intersection-of-two-linked-lists) |
 | [0205-isomorphic-strings](https://github.com/AayushN007/Python-Programming/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/AayushN007/Python-Programming/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/AayushN007/Python-Programming/tree/master/0290-word-pattern) |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0061-rotate-list](https://github.com/AayushN007/Python-Programming/tree/master/0061-rotate-list) |
 | [0125-valid-palindrome](https://github.com/AayushN007/Python-Programming/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/AayushN007/Python-Programming/tree/master/0141-linked-list-cycle) |
+| [0160-intersection-of-two-linked-lists](https://github.com/AayushN007/Python-Programming/tree/master/0160-intersection-of-two-linked-lists) |
 | [0344-reverse-string](https://github.com/AayushN007/Python-Programming/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/AayushN007/Python-Programming/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/AayushN007/Python-Programming/tree/master/0392-is-subsequence) |
@@ -139,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0024-swap-nodes-in-pairs](https://github.com/AayushN007/Python-Programming/tree/master/0024-swap-nodes-in-pairs) |
 | [0061-rotate-list](https://github.com/AayushN007/Python-Programming/tree/master/0061-rotate-list) |
 | [0141-linked-list-cycle](https://github.com/AayushN007/Python-Programming/tree/master/0141-linked-list-cycle) |
+| [0160-intersection-of-two-linked-lists](https://github.com/AayushN007/Python-Programming/tree/master/0160-intersection-of-two-linked-lists) |
 | [0206-reverse-linked-list](https://github.com/AayushN007/Python-Programming/tree/master/0206-reverse-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/AayushN007/Python-Programming/tree/master/0876-middle-of-the-linked-list) |
 ## Recursion
