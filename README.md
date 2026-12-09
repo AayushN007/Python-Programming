@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2022-convert-1d-array-into-2d-array](https://github.com/AayushN007/Python-Programming/tree/master/2022-convert-1d-array-into-2d-array) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/AayushN007/Python-Programming/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2094-finding-3-digit-even-numbers](https://github.com/AayushN007/Python-Programming/tree/master/2094-finding-3-digit-even-numbers) |
+| [2190-most-frequent-number-following-key-in-an-array](https://github.com/AayushN007/Python-Programming/tree/master/2190-most-frequent-number-following-key-in-an-array) |
 ## Backtracking
 |  |
 | ------- |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/AayushN007/Python-Programming/tree/master/2068-check-whether-two-strings-are-almost-equivalent) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/AayushN007/Python-Programming/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2094-finding-3-digit-even-numbers](https://github.com/AayushN007/Python-Programming/tree/master/2094-finding-3-digit-even-numbers) |
+| [2190-most-frequent-number-following-key-in-an-array](https://github.com/AayushN007/Python-Programming/tree/master/2190-most-frequent-number-following-key-in-an-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -129,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/AayushN007/Python-Programming/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/AayushN007/Python-Programming/tree/master/2068-check-whether-two-strings-are-almost-equivalent) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/AayushN007/Python-Programming/tree/master/2085-count-common-words-with-one-occurrence) |
+| [2190-most-frequent-number-following-key-in-an-array](https://github.com/AayushN007/Python-Programming/tree/master/2190-most-frequent-number-following-key-in-an-array) |
 ## Matrix
 |  |
 | ------- |
