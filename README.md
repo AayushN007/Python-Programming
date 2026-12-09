@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2085-count-common-words-with-one-occurrence](https://github.com/AayushN007/Python-Programming/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2094-finding-3-digit-even-numbers](https://github.com/AayushN007/Python-Programming/tree/master/2094-finding-3-digit-even-numbers) |
 | [2190-most-frequent-number-following-key-in-an-array](https://github.com/AayushN007/Python-Programming/tree/master/2190-most-frequent-number-following-key-in-an-array) |
+| [2273-find-resultant-array-after-removing-anagrams](https://github.com/AayushN007/Python-Programming/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 ## Backtracking
 |  |
 | ------- |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2085-count-common-words-with-one-occurrence](https://github.com/AayushN007/Python-Programming/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2094-finding-3-digit-even-numbers](https://github.com/AayushN007/Python-Programming/tree/master/2094-finding-3-digit-even-numbers) |
 | [2190-most-frequent-number-following-key-in-an-array](https://github.com/AayushN007/Python-Programming/tree/master/2190-most-frequent-number-following-key-in-an-array) |
+| [2273-find-resultant-array-after-removing-anagrams](https://github.com/AayushN007/Python-Programming/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 ## Two Pointers
 |  |
 | ------- |
@@ -246,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2062-count-vowel-substrings-of-a-string](https://github.com/AayushN007/Python-Programming/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/AayushN007/Python-Programming/tree/master/2068-check-whether-two-strings-are-almost-equivalent) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/AayushN007/Python-Programming/tree/master/2085-count-common-words-with-one-occurrence) |
+| [2273-find-resultant-array-after-removing-anagrams](https://github.com/AayushN007/Python-Programming/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -290,6 +293,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/AayushN007/Python-Programming/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/AayushN007/Python-Programming/tree/master/0389-find-the-difference) |
 | [2094-finding-3-digit-even-numbers](https://github.com/AayushN007/Python-Programming/tree/master/2094-finding-3-digit-even-numbers) |
+| [2273-find-resultant-array-after-removing-anagrams](https://github.com/AayushN007/Python-Programming/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 ## Queue
 |  |
 | ------- |
