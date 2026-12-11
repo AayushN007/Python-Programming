@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/AayushN007/Python-Programming/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/AayushN007/Python-Programming/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
 | [3731-find-missing-elements](https://github.com/AayushN007/Python-Programming/tree/master/3731-find-missing-elements) |
+| [3745-maximize-expression-of-three-elements](https://github.com/AayushN007/Python-Programming/tree/master/3745-maximize-expression-of-three-elements) |
 ## Backtracking
 |  |
 | ------- |
@@ -129,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1995-count-special-quadruplets](https://github.com/AayushN007/Python-Programming/tree/master/1995-count-special-quadruplets) |
 | [2094-finding-3-digit-even-numbers](https://github.com/AayushN007/Python-Programming/tree/master/2094-finding-3-digit-even-numbers) |
+| [3745-maximize-expression-of-three-elements](https://github.com/AayushN007/Python-Programming/tree/master/3745-maximize-expression-of-three-elements) |
 ## Counting
 |  |
 | ------- |
@@ -311,6 +313,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/AayushN007/Python-Programming/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/AayushN007/Python-Programming/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
 | [3731-find-missing-elements](https://github.com/AayushN007/Python-Programming/tree/master/3731-find-missing-elements) |
+| [3745-maximize-expression-of-three-elements](https://github.com/AayushN007/Python-Programming/tree/master/3745-maximize-expression-of-three-elements) |
 ## Queue
 |  |
 | ------- |
@@ -331,6 +334,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0680-valid-palindrome-ii](https://github.com/AayushN007/Python-Programming/tree/master/0680-valid-palindrome-ii) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/AayushN007/Python-Programming/tree/master/1221-split-a-string-in-balanced-strings) |
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/AayushN007/Python-Programming/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
+| [3745-maximize-expression-of-three-elements](https://github.com/AayushN007/Python-Programming/tree/master/3745-maximize-expression-of-three-elements) |
 ## Tree
 |  |
 | ------- |
