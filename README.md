@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0876-middle-of-the-linked-list](https://github.com/AayushN007/Python-Programming/tree/master/0876-middle-of-the-linked-list) |
 | [0917-reverse-only-letters](https://github.com/AayushN007/Python-Programming/tree/master/0917-reverse-only-letters) |
 | [0925-long-pressed-name](https://github.com/AayushN007/Python-Programming/tree/master/0925-long-pressed-name) |
+| [3992-rearrange-string-to-avoid-character-pair](https://github.com/AayushN007/Python-Programming/tree/master/3992-rearrange-string-to-avoid-character-pair) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -265,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/AayushN007/Python-Programming/tree/master/2068-check-whether-two-strings-are-almost-equivalent) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/AayushN007/Python-Programming/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/AayushN007/Python-Programming/tree/master/2273-find-resultant-array-after-removing-anagrams) |
+| [3992-rearrange-string-to-avoid-character-pair](https://github.com/AayushN007/Python-Programming/tree/master/3992-rearrange-string-to-avoid-character-pair) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -314,6 +316,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/AayushN007/Python-Programming/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
 | [3731-find-missing-elements](https://github.com/AayushN007/Python-Programming/tree/master/3731-find-missing-elements) |
 | [3745-maximize-expression-of-three-elements](https://github.com/AayushN007/Python-Programming/tree/master/3745-maximize-expression-of-three-elements) |
+| [3992-rearrange-string-to-avoid-character-pair](https://github.com/AayushN007/Python-Programming/tree/master/3992-rearrange-string-to-avoid-character-pair) |
 ## Queue
 |  |
 | ------- |
