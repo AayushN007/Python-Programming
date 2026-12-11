@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2190-most-frequent-number-following-key-in-an-array](https://github.com/AayushN007/Python-Programming/tree/master/2190-most-frequent-number-following-key-in-an-array) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/AayushN007/Python-Programming/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/AayushN007/Python-Programming/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
+| [3731-find-missing-elements](https://github.com/AayushN007/Python-Programming/tree/master/3731-find-missing-elements) |
 ## Backtracking
 |  |
 | ------- |
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2190-most-frequent-number-following-key-in-an-array](https://github.com/AayushN007/Python-Programming/tree/master/2190-most-frequent-number-following-key-in-an-array) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/AayushN007/Python-Programming/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/AayushN007/Python-Programming/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
+| [3731-find-missing-elements](https://github.com/AayushN007/Python-Programming/tree/master/3731-find-missing-elements) |
 ## Two Pointers
 |  |
 | ------- |
@@ -308,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2094-finding-3-digit-even-numbers](https://github.com/AayushN007/Python-Programming/tree/master/2094-finding-3-digit-even-numbers) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/AayushN007/Python-Programming/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/AayushN007/Python-Programming/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
+| [3731-find-missing-elements](https://github.com/AayushN007/Python-Programming/tree/master/3731-find-missing-elements) |
 ## Queue
 |  |
 | ------- |
