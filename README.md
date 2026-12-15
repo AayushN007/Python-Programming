@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2094-finding-3-digit-even-numbers](https://github.com/AayushN007/Python-Programming/tree/master/2094-finding-3-digit-even-numbers) |
 | [2190-most-frequent-number-following-key-in-an-array](https://github.com/AayushN007/Python-Programming/tree/master/2190-most-frequent-number-following-key-in-an-array) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/AayushN007/Python-Programming/tree/master/2273-find-resultant-array-after-removing-anagrams) |
+| [2389-longest-subsequence-with-limited-sum](https://github.com/AayushN007/Python-Programming/tree/master/2389-longest-subsequence-with-limited-sum) |
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/AayushN007/Python-Programming/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
 | [3731-find-missing-elements](https://github.com/AayushN007/Python-Programming/tree/master/3731-find-missing-elements) |
 | [3745-maximize-expression-of-three-elements](https://github.com/AayushN007/Python-Programming/tree/master/3745-maximize-expression-of-three-elements) |
@@ -138,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1991-find-the-middle-index-in-array](https://github.com/AayushN007/Python-Programming/tree/master/1991-find-the-middle-index-in-array) |
+| [2389-longest-subsequence-with-limited-sum](https://github.com/AayushN007/Python-Programming/tree/master/2389-longest-subsequence-with-limited-sum) |
 ## Enumeration
 |  |
 | ------- |
@@ -328,6 +330,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AayushN007/Python-Programming/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2094-finding-3-digit-even-numbers](https://github.com/AayushN007/Python-Programming/tree/master/2094-finding-3-digit-even-numbers) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/AayushN007/Python-Programming/tree/master/2273-find-resultant-array-after-removing-anagrams) |
+| [2389-longest-subsequence-with-limited-sum](https://github.com/AayushN007/Python-Programming/tree/master/2389-longest-subsequence-with-limited-sum) |
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/AayushN007/Python-Programming/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
 | [3731-find-missing-elements](https://github.com/AayushN007/Python-Programming/tree/master/3731-find-missing-elements) |
 | [3745-maximize-expression-of-three-elements](https://github.com/AayushN007/Python-Programming/tree/master/3745-maximize-expression-of-three-elements) |
@@ -353,6 +356,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0502-ipo](https://github.com/AayushN007/Python-Programming/tree/master/0502-ipo) |
 | [0680-valid-palindrome-ii](https://github.com/AayushN007/Python-Programming/tree/master/0680-valid-palindrome-ii) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/AayushN007/Python-Programming/tree/master/1221-split-a-string-in-balanced-strings) |
+| [2389-longest-subsequence-with-limited-sum](https://github.com/AayushN007/Python-Programming/tree/master/2389-longest-subsequence-with-limited-sum) |
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/AayushN007/Python-Programming/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
 | [3745-maximize-expression-of-three-elements](https://github.com/AayushN007/Python-Programming/tree/master/3745-maximize-expression-of-three-elements) |
 ## Tree
@@ -416,4 +420,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AayushN007/Python-Programming/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [2389-longest-subsequence-with-limited-sum](https://github.com/AayushN007/Python-Programming/tree/master/2389-longest-subsequence-with-limited-sum) |
 <!---LeetCode Topics End-->
