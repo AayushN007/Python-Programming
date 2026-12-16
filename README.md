@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/AayushN007/Python-Programming/tree/master/0042-trapping-rain-water) |
 | [0047-permutations-ii](https://github.com/AayushN007/Python-Programming/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/AayushN007/Python-Programming/tree/master/0049-group-anagrams) |
+| [0056-merge-intervals](https://github.com/AayushN007/Python-Programming/tree/master/0056-merge-intervals) |
 | [0084-largest-rectangle-in-histogram](https://github.com/AayushN007/Python-Programming/tree/master/0084-largest-rectangle-in-histogram) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/AayushN007/Python-Programming/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0480-sliding-window-median](https://github.com/AayushN007/Python-Programming/tree/master/0480-sliding-window-median) |
@@ -330,6 +331,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0047-permutations-ii](https://github.com/AayushN007/Python-Programming/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/AayushN007/Python-Programming/tree/master/0049-group-anagrams) |
+| [0056-merge-intervals](https://github.com/AayushN007/Python-Programming/tree/master/0056-merge-intervals) |
 | [0242-valid-anagram](https://github.com/AayushN007/Python-Programming/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/AayushN007/Python-Programming/tree/master/0389-find-the-difference) |
 | [0502-ipo](https://github.com/AayushN007/Python-Programming/tree/master/0502-ipo) |
@@ -428,4 +430,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AayushN007/Python-Programming/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/AayushN007/Python-Programming/tree/master/2389-longest-subsequence-with-limited-sum) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/AayushN007/Python-Programming/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
