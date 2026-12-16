@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/AayushN007/Python-Programming/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/AayushN007/Python-Programming/tree/master/0042-trapping-rain-water) |
 | [0047-permutations-ii](https://github.com/AayushN007/Python-Programming/tree/master/0047-permutations-ii) |
+| [0049-group-anagrams](https://github.com/AayushN007/Python-Programming/tree/master/0049-group-anagrams) |
 | [0084-largest-rectangle-in-histogram](https://github.com/AayushN007/Python-Programming/tree/master/0084-largest-rectangle-in-histogram) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/AayushN007/Python-Programming/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0480-sliding-window-median](https://github.com/AayushN007/Python-Programming/tree/master/0480-sliding-window-median) |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/AayushN007/Python-Programming/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/AayushN007/Python-Programming/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0041-first-missing-positive](https://github.com/AayushN007/Python-Programming/tree/master/0041-first-missing-positive) |
+| [0049-group-anagrams](https://github.com/AayushN007/Python-Programming/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/AayushN007/Python-Programming/tree/master/0076-minimum-window-substring) |
 | [0127-word-ladder](https://github.com/AayushN007/Python-Programming/tree/master/0127-word-ladder) |
 | [0141-linked-list-cycle](https://github.com/AayushN007/Python-Programming/tree/master/0141-linked-list-cycle) |
@@ -212,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/AayushN007/Python-Programming/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/AayushN007/Python-Programming/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0043-multiply-strings](https://github.com/AayushN007/Python-Programming/tree/master/0043-multiply-strings) |
+| [0049-group-anagrams](https://github.com/AayushN007/Python-Programming/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/AayushN007/Python-Programming/tree/master/0058-length-of-last-word) |
 | [0065-valid-number](https://github.com/AayushN007/Python-Programming/tree/master/0065-valid-number) |
 | [0071-simplify-path](https://github.com/AayushN007/Python-Programming/tree/master/0071-simplify-path) |
@@ -326,6 +329,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0047-permutations-ii](https://github.com/AayushN007/Python-Programming/tree/master/0047-permutations-ii) |
+| [0049-group-anagrams](https://github.com/AayushN007/Python-Programming/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/AayushN007/Python-Programming/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/AayushN007/Python-Programming/tree/master/0389-find-the-difference) |
 | [0502-ipo](https://github.com/AayushN007/Python-Programming/tree/master/0502-ipo) |
