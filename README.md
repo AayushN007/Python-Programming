@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/AayushN007/Python-Programming/tree/master/0042-trapping-rain-water) |
 | [0047-permutations-ii](https://github.com/AayushN007/Python-Programming/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/AayushN007/Python-Programming/tree/master/0049-group-anagrams) |
+| [0051-n-queens](https://github.com/AayushN007/Python-Programming/tree/master/0051-n-queens) |
 | [0056-merge-intervals](https://github.com/AayushN007/Python-Programming/tree/master/0056-merge-intervals) |
 | [0084-largest-rectangle-in-histogram](https://github.com/AayushN007/Python-Programming/tree/master/0084-largest-rectangle-in-histogram) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/AayushN007/Python-Programming/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/AayushN007/Python-Programming/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0040-combination-sum-ii](https://github.com/AayushN007/Python-Programming/tree/master/0040-combination-sum-ii) |
 | [0047-permutations-ii](https://github.com/AayushN007/Python-Programming/tree/master/0047-permutations-ii) |
+| [0051-n-queens](https://github.com/AayushN007/Python-Programming/tree/master/0051-n-queens) |
 | [0093-restore-ip-addresses](https://github.com/AayushN007/Python-Programming/tree/master/0093-restore-ip-addresses) |
 | [0257-binary-tree-paths](https://github.com/AayushN007/Python-Programming/tree/master/0257-binary-tree-paths) |
 ## Hash Table
@@ -436,4 +438,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/AayushN007/Python-Programming/tree/master/0056-merge-intervals) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/AayushN007/Python-Programming/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
