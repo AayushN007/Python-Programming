@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/AayushN007/Python-Programming/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0149-max-points-on-a-line](https://github.com/AayushN007/Python-Programming/tree/master/0149-max-points-on-a-line) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/AayushN007/Python-Programming/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
+| [0212-word-search-ii](https://github.com/AayushN007/Python-Programming/tree/master/0212-word-search-ii) |
 | [0480-sliding-window-median](https://github.com/AayushN007/Python-Programming/tree/master/0480-sliding-window-median) |
 | [0502-ipo](https://github.com/AayushN007/Python-Programming/tree/master/0502-ipo) |
 | [0682-baseball-game](https://github.com/AayushN007/Python-Programming/tree/master/0682-baseball-game) |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0047-permutations-ii](https://github.com/AayushN007/Python-Programming/tree/master/0047-permutations-ii) |
 | [0051-n-queens](https://github.com/AayushN007/Python-Programming/tree/master/0051-n-queens) |
 | [0093-restore-ip-addresses](https://github.com/AayushN007/Python-Programming/tree/master/0093-restore-ip-addresses) |
+| [0212-word-search-ii](https://github.com/AayushN007/Python-Programming/tree/master/0212-word-search-ii) |
 | [0257-binary-tree-paths](https://github.com/AayushN007/Python-Programming/tree/master/0257-binary-tree-paths) |
 ## Hash Table
 |  |
@@ -177,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0212-word-search-ii](https://github.com/AayushN007/Python-Programming/tree/master/0212-word-search-ii) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/AayushN007/Python-Programming/tree/master/2022-convert-1d-array-into-2d-array) |
 ## Simulation
 |  |
@@ -237,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0168-excel-sheet-column-title](https://github.com/AayushN007/Python-Programming/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/AayushN007/Python-Programming/tree/master/0171-excel-sheet-column-number) |
 | [0205-isomorphic-strings](https://github.com/AayushN007/Python-Programming/tree/master/0205-isomorphic-strings) |
+| [0212-word-search-ii](https://github.com/AayushN007/Python-Programming/tree/master/0212-word-search-ii) |
 | [0242-valid-anagram](https://github.com/AayushN007/Python-Programming/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/AayushN007/Python-Programming/tree/master/0257-binary-tree-paths) |
 | [0290-word-pattern](https://github.com/AayushN007/Python-Programming/tree/master/0290-word-pattern) |
@@ -453,4 +457,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/AayushN007/Python-Programming/tree/master/0149-max-points-on-a-line) |
+## Trie
+|  |
+| ------- |
+| [0212-word-search-ii](https://github.com/AayushN007/Python-Programming/tree/master/0212-word-search-ii) |
 <!---LeetCode Topics End-->
