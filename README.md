@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/AayushN007/Python-Programming/tree/master/0056-merge-intervals) |
 | [0084-largest-rectangle-in-histogram](https://github.com/AayushN007/Python-Programming/tree/master/0084-largest-rectangle-in-histogram) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/AayushN007/Python-Programming/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
+| [0149-max-points-on-a-line](https://github.com/AayushN007/Python-Programming/tree/master/0149-max-points-on-a-line) |
 | [0480-sliding-window-median](https://github.com/AayushN007/Python-Programming/tree/master/0480-sliding-window-median) |
 | [0502-ipo](https://github.com/AayushN007/Python-Programming/tree/master/0502-ipo) |
 | [0682-baseball-game](https://github.com/AayushN007/Python-Programming/tree/master/0682-baseball-game) |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/AayushN007/Python-Programming/tree/master/0076-minimum-window-substring) |
 | [0127-word-ladder](https://github.com/AayushN007/Python-Programming/tree/master/0127-word-ladder) |
 | [0141-linked-list-cycle](https://github.com/AayushN007/Python-Programming/tree/master/0141-linked-list-cycle) |
+| [0149-max-points-on-a-line](https://github.com/AayushN007/Python-Programming/tree/master/0149-max-points-on-a-line) |
 | [0160-intersection-of-two-linked-lists](https://github.com/AayushN007/Python-Programming/tree/master/0160-intersection-of-two-linked-lists) |
 | [0205-isomorphic-strings](https://github.com/AayushN007/Python-Programming/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/AayushN007/Python-Programming/tree/master/0242-valid-anagram) |
@@ -322,6 +324,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/AayushN007/Python-Programming/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/AayushN007/Python-Programming/tree/master/0013-roman-to-integer) |
 | [0043-multiply-strings](https://github.com/AayushN007/Python-Programming/tree/master/0043-multiply-strings) |
+| [0149-max-points-on-a-line](https://github.com/AayushN007/Python-Programming/tree/master/0149-max-points-on-a-line) |
 | [0168-excel-sheet-column-title](https://github.com/AayushN007/Python-Programming/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/AayushN007/Python-Programming/tree/master/0171-excel-sheet-column-number) |
 | [0412-fizz-buzz](https://github.com/AayushN007/Python-Programming/tree/master/0412-fizz-buzz) |
@@ -391,10 +394,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Euclidean Algorithm
 |  |
 | ------- |
+| [0149-max-points-on-a-line](https://github.com/AayushN007/Python-Programming/tree/master/0149-max-points-on-a-line) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/AayushN007/Python-Programming/tree/master/1071-greatest-common-divisor-of-strings) |
 ## Greatest Common Divisor
 |  |
 | ------- |
+| [0149-max-points-on-a-line](https://github.com/AayushN007/Python-Programming/tree/master/0149-max-points-on-a-line) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/AayushN007/Python-Programming/tree/master/1071-greatest-common-divisor-of-strings) |
 ## Longest Increasing Subsequence
 |  |
@@ -442,4 +447,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/AayushN007/Python-Programming/tree/master/0051-n-queens) |
+## Geometry
+|  |
+| ------- |
+| [0149-max-points-on-a-line](https://github.com/AayushN007/Python-Programming/tree/master/0149-max-points-on-a-line) |
 <!---LeetCode Topics End-->
