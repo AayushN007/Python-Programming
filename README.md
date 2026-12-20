@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0480-sliding-window-median](https://github.com/AayushN007/Python-Programming/tree/master/0480-sliding-window-median) |
 | [0502-ipo](https://github.com/AayushN007/Python-Programming/tree/master/0502-ipo) |
 | [0682-baseball-game](https://github.com/AayushN007/Python-Programming/tree/master/0682-baseball-game) |
+| [0689-maximum-sum-of-3-non-overlapping-subarrays](https://github.com/AayushN007/Python-Programming/tree/master/0689-maximum-sum-of-3-non-overlapping-subarrays) |
 | [0804-unique-morse-code-words](https://github.com/AayushN007/Python-Programming/tree/master/0804-unique-morse-code-words) |
 | [0944-delete-columns-to-make-sorted](https://github.com/AayushN007/Python-Programming/tree/master/0944-delete-columns-to-make-sorted) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/AayushN007/Python-Programming/tree/master/1160-find-words-that-can-be-formed-by-characters) |
@@ -134,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/AayushN007/Python-Programming/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/AayushN007/Python-Programming/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0392-is-subsequence](https://github.com/AayushN007/Python-Programming/tree/master/0392-is-subsequence) |
+| [0689-maximum-sum-of-3-non-overlapping-subarrays](https://github.com/AayushN007/Python-Programming/tree/master/0689-maximum-sum-of-3-non-overlapping-subarrays) |
 ## Stack
 |  |
 | ------- |
@@ -155,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0689-maximum-sum-of-3-non-overlapping-subarrays](https://github.com/AayushN007/Python-Programming/tree/master/0689-maximum-sum-of-3-non-overlapping-subarrays) |
 | [1991-find-the-middle-index-in-array](https://github.com/AayushN007/Python-Programming/tree/master/1991-find-the-middle-index-in-array) |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/AayushN007/Python-Programming/tree/master/2389-longest-subsequence-with-limited-sum) |
 ## Enumeration
@@ -378,6 +381,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/AayushN007/Python-Programming/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/AayushN007/Python-Programming/tree/master/0076-minimum-window-substring) |
 | [0480-sliding-window-median](https://github.com/AayushN007/Python-Programming/tree/master/0480-sliding-window-median) |
+| [0689-maximum-sum-of-3-non-overlapping-subarrays](https://github.com/AayushN007/Python-Programming/tree/master/0689-maximum-sum-of-3-non-overlapping-subarrays) |
 ## Greedy
 |  |
 | ------- |
