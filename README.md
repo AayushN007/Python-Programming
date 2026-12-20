@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/AayushN007/Python-Programming/tree/master/0682-baseball-game) |
 | [0689-maximum-sum-of-3-non-overlapping-subarrays](https://github.com/AayushN007/Python-Programming/tree/master/0689-maximum-sum-of-3-non-overlapping-subarrays) |
 | [0691-stickers-to-spell-word](https://github.com/AayushN007/Python-Programming/tree/master/0691-stickers-to-spell-word) |
+| [0710-random-pick-with-blacklist](https://github.com/AayushN007/Python-Programming/tree/master/0710-random-pick-with-blacklist) |
 | [0804-unique-morse-code-words](https://github.com/AayushN007/Python-Programming/tree/master/0804-unique-morse-code-words) |
 | [0944-delete-columns-to-make-sorted](https://github.com/AayushN007/Python-Programming/tree/master/0944-delete-columns-to-make-sorted) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/AayushN007/Python-Programming/tree/master/1160-find-words-that-can-be-formed-by-characters) |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0409-longest-palindrome](https://github.com/AayushN007/Python-Programming/tree/master/0409-longest-palindrome) |
 | [0480-sliding-window-median](https://github.com/AayushN007/Python-Programming/tree/master/0480-sliding-window-median) |
 | [0691-stickers-to-spell-word](https://github.com/AayushN007/Python-Programming/tree/master/0691-stickers-to-spell-word) |
+| [0710-random-pick-with-blacklist](https://github.com/AayushN007/Python-Programming/tree/master/0710-random-pick-with-blacklist) |
 | [0804-unique-morse-code-words](https://github.com/AayushN007/Python-Programming/tree/master/0804-unique-morse-code-words) |
 | [0859-buddy-strings](https://github.com/AayushN007/Python-Programming/tree/master/0859-buddy-strings) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/AayushN007/Python-Programming/tree/master/0884-uncommon-words-from-two-sentences) |
@@ -348,6 +350,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0171-excel-sheet-column-number](https://github.com/AayushN007/Python-Programming/tree/master/0171-excel-sheet-column-number) |
 | [0412-fizz-buzz](https://github.com/AayushN007/Python-Programming/tree/master/0412-fizz-buzz) |
 | [0504-base-7](https://github.com/AayushN007/Python-Programming/tree/master/0504-base-7) |
+| [0710-random-pick-with-blacklist](https://github.com/AayushN007/Python-Programming/tree/master/0710-random-pick-with-blacklist) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/AayushN007/Python-Programming/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1154-day-of-the-year](https://github.com/AayushN007/Python-Programming/tree/master/1154-day-of-the-year) |
 | [1399-count-largest-group](https://github.com/AayushN007/Python-Programming/tree/master/1399-count-largest-group) |
@@ -363,6 +366,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/AayushN007/Python-Programming/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/AayushN007/Python-Programming/tree/master/0389-find-the-difference) |
 | [0502-ipo](https://github.com/AayushN007/Python-Programming/tree/master/0502-ipo) |
+| [0710-random-pick-with-blacklist](https://github.com/AayushN007/Python-Programming/tree/master/0710-random-pick-with-blacklist) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/AayushN007/Python-Programming/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AayushN007/Python-Programming/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2094-finding-3-digit-even-numbers](https://github.com/AayushN007/Python-Programming/tree/master/2094-finding-3-digit-even-numbers) |
@@ -463,6 +467,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0710-random-pick-with-blacklist](https://github.com/AayushN007/Python-Programming/tree/master/0710-random-pick-with-blacklist) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AayushN007/Python-Programming/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/AayushN007/Python-Programming/tree/master/2389-longest-subsequence-with-limited-sum) |
 ## Quicksort
@@ -509,4 +514,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0691-stickers-to-spell-word](https://github.com/AayushN007/Python-Programming/tree/master/0691-stickers-to-spell-word) |
+## Randomized
+|  |
+| ------- |
+| [0710-random-pick-with-blacklist](https://github.com/AayushN007/Python-Programming/tree/master/0710-random-pick-with-blacklist) |
 <!---LeetCode Topics End-->
