@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0047-permutations-ii](https://github.com/AayushN007/Python-Programming/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/AayushN007/Python-Programming/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/AayushN007/Python-Programming/tree/master/0051-n-queens) |
+| [0054-spiral-matrix](https://github.com/AayushN007/Python-Programming/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/AayushN007/Python-Programming/tree/master/0056-merge-intervals) |
 | [0084-largest-rectangle-in-histogram](https://github.com/AayushN007/Python-Programming/tree/master/0084-largest-rectangle-in-histogram) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/AayushN007/Python-Programming/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -194,12 +195,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/AayushN007/Python-Programming/tree/master/0054-spiral-matrix) |
 | [0212-word-search-ii](https://github.com/AayushN007/Python-Programming/tree/master/0212-word-search-ii) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/AayushN007/Python-Programming/tree/master/2022-convert-1d-array-into-2d-array) |
 ## Simulation
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/AayushN007/Python-Programming/tree/master/0043-multiply-strings) |
+| [0054-spiral-matrix](https://github.com/AayushN007/Python-Programming/tree/master/0054-spiral-matrix) |
 | [0412-fizz-buzz](https://github.com/AayushN007/Python-Programming/tree/master/0412-fizz-buzz) |
 | [0657-robot-return-to-origin](https://github.com/AayushN007/Python-Programming/tree/master/0657-robot-return-to-origin) |
 | [0682-baseball-game](https://github.com/AayushN007/Python-Programming/tree/master/0682-baseball-game) |
