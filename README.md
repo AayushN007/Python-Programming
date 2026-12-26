@@ -377,6 +377,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0171-excel-sheet-column-number](https://github.com/AayushN007/Python-Programming/tree/master/0171-excel-sheet-column-number) |
 | [0412-fizz-buzz](https://github.com/AayushN007/Python-Programming/tree/master/0412-fizz-buzz) |
 | [0470-implement-rand10-using-rand7](https://github.com/AayushN007/Python-Programming/tree/master/0470-implement-rand10-using-rand7) |
+| [0478-generate-random-point-in-a-circle](https://github.com/AayushN007/Python-Programming/tree/master/0478-generate-random-point-in-a-circle) |
 | [0504-base-7](https://github.com/AayushN007/Python-Programming/tree/master/0504-base-7) |
 | [0528-random-pick-with-weight](https://github.com/AayushN007/Python-Programming/tree/master/0528-random-pick-with-weight) |
 | [0564-find-the-closest-palindrome](https://github.com/AayushN007/Python-Programming/tree/master/0564-find-the-closest-palindrome) |
@@ -518,6 +519,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/AayushN007/Python-Programming/tree/master/0149-max-points-on-a-line) |
+| [0478-generate-random-point-in-a-circle](https://github.com/AayushN007/Python-Programming/tree/master/0478-generate-random-point-in-a-circle) |
 | [0587-erect-the-fence](https://github.com/AayushN007/Python-Programming/tree/master/0587-erect-the-fence) |
 ## Trie
 |  |
@@ -555,6 +557,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0470-implement-rand10-using-rand7](https://github.com/AayushN007/Python-Programming/tree/master/0470-implement-rand10-using-rand7) |
+| [0478-generate-random-point-in-a-circle](https://github.com/AayushN007/Python-Programming/tree/master/0478-generate-random-point-in-a-circle) |
 | [0528-random-pick-with-weight](https://github.com/AayushN007/Python-Programming/tree/master/0528-random-pick-with-weight) |
 | [0710-random-pick-with-blacklist](https://github.com/AayushN007/Python-Programming/tree/master/0710-random-pick-with-blacklist) |
 ## Convex Hull
@@ -569,6 +572,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0470-implement-rand10-using-rand7](https://github.com/AayushN007/Python-Programming/tree/master/0470-implement-rand10-using-rand7) |
+| [0478-generate-random-point-in-a-circle](https://github.com/AayushN007/Python-Programming/tree/master/0478-generate-random-point-in-a-circle) |
 ## Probability and Statistics
 |  |
 | ------- |
