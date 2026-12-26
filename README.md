@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0212-word-search-ii](https://github.com/AayushN007/Python-Programming/tree/master/0212-word-search-ii) |
 | [0218-the-skyline-problem](https://github.com/AayushN007/Python-Programming/tree/master/0218-the-skyline-problem) |
 | [0480-sliding-window-median](https://github.com/AayushN007/Python-Programming/tree/master/0480-sliding-window-median) |
+| [0486-predict-the-winner](https://github.com/AayushN007/Python-Programming/tree/master/0486-predict-the-winner) |
 | [0502-ipo](https://github.com/AayushN007/Python-Programming/tree/master/0502-ipo) |
 | [0528-random-pick-with-weight](https://github.com/AayushN007/Python-Programming/tree/master/0528-random-pick-with-weight) |
 | [0587-erect-the-fence](https://github.com/AayushN007/Python-Programming/tree/master/0587-erect-the-fence) |
@@ -151,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/AayushN007/Python-Programming/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0338-counting-bits](https://github.com/AayushN007/Python-Programming/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/AayushN007/Python-Programming/tree/master/0392-is-subsequence) |
+| [0486-predict-the-winner](https://github.com/AayushN007/Python-Programming/tree/master/0486-predict-the-winner) |
 | [0689-maximum-sum-of-3-non-overlapping-subarrays](https://github.com/AayushN007/Python-Programming/tree/master/0689-maximum-sum-of-3-non-overlapping-subarrays) |
 | [0691-stickers-to-spell-word](https://github.com/AayushN007/Python-Programming/tree/master/0691-stickers-to-spell-word) |
 | [0746-min-cost-climbing-stairs](https://github.com/AayushN007/Python-Programming/tree/master/0746-min-cost-climbing-stairs) |
@@ -243,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0024-swap-nodes-in-pairs](https://github.com/AayushN007/Python-Programming/tree/master/0024-swap-nodes-in-pairs) |
 | [0060-permutation-sequence](https://github.com/AayushN007/Python-Programming/tree/master/0060-permutation-sequence) |
 | [0206-reverse-linked-list](https://github.com/AayushN007/Python-Programming/tree/master/0206-reverse-linked-list) |
+| [0486-predict-the-winner](https://github.com/AayushN007/Python-Programming/tree/master/0486-predict-the-winner) |
 | [2094-finding-3-digit-even-numbers](https://github.com/AayushN007/Python-Programming/tree/master/2094-finding-3-digit-even-numbers) |
 ## String
 |  |
@@ -378,6 +381,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/AayushN007/Python-Programming/tree/master/0412-fizz-buzz) |
 | [0470-implement-rand10-using-rand7](https://github.com/AayushN007/Python-Programming/tree/master/0470-implement-rand10-using-rand7) |
 | [0478-generate-random-point-in-a-circle](https://github.com/AayushN007/Python-Programming/tree/master/0478-generate-random-point-in-a-circle) |
+| [0486-predict-the-winner](https://github.com/AayushN007/Python-Programming/tree/master/0486-predict-the-winner) |
 | [0504-base-7](https://github.com/AayushN007/Python-Programming/tree/master/0504-base-7) |
 | [0528-random-pick-with-weight](https://github.com/AayushN007/Python-Programming/tree/master/0528-random-pick-with-weight) |
 | [0564-find-the-closest-palindrome](https://github.com/AayushN007/Python-Programming/tree/master/0564-find-the-closest-palindrome) |
@@ -577,4 +581,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0470-implement-rand10-using-rand7](https://github.com/AayushN007/Python-Programming/tree/master/0470-implement-rand10-using-rand7) |
+## Minimax
+|  |
+| ------- |
+| [0486-predict-the-winner](https://github.com/AayushN007/Python-Programming/tree/master/0486-predict-the-winner) |
+## Game Theory
+|  |
+| ------- |
+| [0486-predict-the-winner](https://github.com/AayushN007/Python-Programming/tree/master/0486-predict-the-winner) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [0486-predict-the-winner](https://github.com/AayushN007/Python-Programming/tree/master/0486-predict-the-winner) |
 <!---LeetCode Topics End-->
