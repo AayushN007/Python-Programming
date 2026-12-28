@@ -379,6 +379,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/AayushN007/Python-Programming/tree/master/0050-powx-n) |
 | [0060-permutation-sequence](https://github.com/AayushN007/Python-Programming/tree/master/0060-permutation-sequence) |
 | [0062-unique-paths](https://github.com/AayushN007/Python-Programming/tree/master/0062-unique-paths) |
+| [0069-sqrtx](https://github.com/AayushN007/Python-Programming/tree/master/0069-sqrtx) |
 | [0149-max-points-on-a-line](https://github.com/AayushN007/Python-Programming/tree/master/0149-max-points-on-a-line) |
 | [0168-excel-sheet-column-title](https://github.com/AayushN007/Python-Programming/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/AayushN007/Python-Programming/tree/master/0171-excel-sheet-column-number) |
@@ -511,6 +512,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/AayushN007/Python-Programming/tree/master/0069-sqrtx) |
 | [0528-random-pick-with-weight](https://github.com/AayushN007/Python-Programming/tree/master/0528-random-pick-with-weight) |
 | [0710-random-pick-with-blacklist](https://github.com/AayushN007/Python-Programming/tree/master/0710-random-pick-with-blacklist) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AayushN007/Python-Programming/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -601,4 +603,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/AayushN007/Python-Programming/tree/master/0062-unique-paths) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/AayushN007/Python-Programming/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
