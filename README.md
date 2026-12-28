@@ -142,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/AayushN007/Python-Programming/tree/master/0005-longest-palindromic-substring) |
 | [0010-regular-expression-matching](https://github.com/AayushN007/Python-Programming/tree/master/0010-regular-expression-matching) |
 | [0042-trapping-rain-water](https://github.com/AayushN007/Python-Programming/tree/master/0042-trapping-rain-water) |
+| [0062-unique-paths](https://github.com/AayushN007/Python-Programming/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/AayushN007/Python-Programming/tree/master/0063-unique-paths-ii) |
 | [0072-edit-distance](https://github.com/AayushN007/Python-Programming/tree/master/0072-edit-distance) |
 | [0087-scramble-string](https://github.com/AayushN007/Python-Programming/tree/master/0087-scramble-string) |
@@ -377,6 +378,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/AayushN007/Python-Programming/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/AayushN007/Python-Programming/tree/master/0050-powx-n) |
 | [0060-permutation-sequence](https://github.com/AayushN007/Python-Programming/tree/master/0060-permutation-sequence) |
+| [0062-unique-paths](https://github.com/AayushN007/Python-Programming/tree/master/0062-unique-paths) |
 | [0149-max-points-on-a-line](https://github.com/AayushN007/Python-Programming/tree/master/0149-max-points-on-a-line) |
 | [0168-excel-sheet-column-title](https://github.com/AayushN007/Python-Programming/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/AayushN007/Python-Programming/tree/master/0171-excel-sheet-column-number) |
@@ -595,4 +597,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0486-predict-the-winner](https://github.com/AayushN007/Python-Programming/tree/master/0486-predict-the-winner) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/AayushN007/Python-Programming/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
