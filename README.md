@@ -144,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/AayushN007/Python-Programming/tree/master/0042-trapping-rain-water) |
 | [0062-unique-paths](https://github.com/AayushN007/Python-Programming/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/AayushN007/Python-Programming/tree/master/0063-unique-paths-ii) |
+| [0070-climbing-stairs](https://github.com/AayushN007/Python-Programming/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/AayushN007/Python-Programming/tree/master/0072-edit-distance) |
 | [0087-scramble-string](https://github.com/AayushN007/Python-Programming/tree/master/0087-scramble-string) |
 | [0091-decode-ways](https://github.com/AayushN007/Python-Programming/tree/master/0091-decode-ways) |
@@ -380,6 +381,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0060-permutation-sequence](https://github.com/AayushN007/Python-Programming/tree/master/0060-permutation-sequence) |
 | [0062-unique-paths](https://github.com/AayushN007/Python-Programming/tree/master/0062-unique-paths) |
 | [0069-sqrtx](https://github.com/AayushN007/Python-Programming/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/AayushN007/Python-Programming/tree/master/0070-climbing-stairs) |
 | [0149-max-points-on-a-line](https://github.com/AayushN007/Python-Programming/tree/master/0149-max-points-on-a-line) |
 | [0168-excel-sheet-column-title](https://github.com/AayushN007/Python-Programming/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/AayushN007/Python-Programming/tree/master/0171-excel-sheet-column-number) |
@@ -558,6 +560,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/AayushN007/Python-Programming/tree/master/0070-climbing-stairs) |
 | [0691-stickers-to-spell-word](https://github.com/AayushN007/Python-Programming/tree/master/0691-stickers-to-spell-word) |
 ## Bitmask
 |  |
