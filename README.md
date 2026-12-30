@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0528-random-pick-with-weight](https://github.com/AayushN007/Python-Programming/tree/master/0528-random-pick-with-weight) |
 | [0587-erect-the-fence](https://github.com/AayushN007/Python-Programming/tree/master/0587-erect-the-fence) |
 | [0611-valid-triangle-number](https://github.com/AayushN007/Python-Programming/tree/master/0611-valid-triangle-number) |
+| [0646-maximum-length-of-pair-chain](https://github.com/AayushN007/Python-Programming/tree/master/0646-maximum-length-of-pair-chain) |
 | [0682-baseball-game](https://github.com/AayushN007/Python-Programming/tree/master/0682-baseball-game) |
 | [0689-maximum-sum-of-3-non-overlapping-subarrays](https://github.com/AayushN007/Python-Programming/tree/master/0689-maximum-sum-of-3-non-overlapping-subarrays) |
 | [0691-stickers-to-spell-word](https://github.com/AayushN007/Python-Programming/tree/master/0691-stickers-to-spell-word) |
@@ -158,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0338-counting-bits](https://github.com/AayushN007/Python-Programming/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/AayushN007/Python-Programming/tree/master/0392-is-subsequence) |
 | [0486-predict-the-winner](https://github.com/AayushN007/Python-Programming/tree/master/0486-predict-the-winner) |
+| [0646-maximum-length-of-pair-chain](https://github.com/AayushN007/Python-Programming/tree/master/0646-maximum-length-of-pair-chain) |
 | [0689-maximum-sum-of-3-non-overlapping-subarrays](https://github.com/AayushN007/Python-Programming/tree/master/0689-maximum-sum-of-3-non-overlapping-subarrays) |
 | [0691-stickers-to-spell-word](https://github.com/AayushN007/Python-Programming/tree/master/0691-stickers-to-spell-word) |
 | [0746-min-cost-climbing-stairs](https://github.com/AayushN007/Python-Programming/tree/master/0746-min-cost-climbing-stairs) |
@@ -417,6 +419,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/AayushN007/Python-Programming/tree/master/0389-find-the-difference) |
 | [0502-ipo](https://github.com/AayushN007/Python-Programming/tree/master/0502-ipo) |
 | [0611-valid-triangle-number](https://github.com/AayushN007/Python-Programming/tree/master/0611-valid-triangle-number) |
+| [0646-maximum-length-of-pair-chain](https://github.com/AayushN007/Python-Programming/tree/master/0646-maximum-length-of-pair-chain) |
 | [0710-random-pick-with-blacklist](https://github.com/AayushN007/Python-Programming/tree/master/0710-random-pick-with-blacklist) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/AayushN007/Python-Programming/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AayushN007/Python-Programming/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -450,6 +453,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0409-longest-palindrome](https://github.com/AayushN007/Python-Programming/tree/master/0409-longest-palindrome) |
 | [0502-ipo](https://github.com/AayushN007/Python-Programming/tree/master/0502-ipo) |
 | [0611-valid-triangle-number](https://github.com/AayushN007/Python-Programming/tree/master/0611-valid-triangle-number) |
+| [0646-maximum-length-of-pair-chain](https://github.com/AayushN007/Python-Programming/tree/master/0646-maximum-length-of-pair-chain) |
 | [0680-valid-palindrome-ii](https://github.com/AayushN007/Python-Programming/tree/master/0680-valid-palindrome-ii) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/AayushN007/Python-Programming/tree/master/1221-split-a-string-in-balanced-strings) |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/AayushN007/Python-Programming/tree/master/2389-longest-subsequence-with-limited-sum) |
@@ -488,6 +492,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Longest Increasing Subsequence
 |  |
 | ------- |
+| [0646-maximum-length-of-pair-chain](https://github.com/AayushN007/Python-Programming/tree/master/0646-maximum-length-of-pair-chain) |
 | [0944-delete-columns-to-make-sorted](https://github.com/AayushN007/Python-Programming/tree/master/0944-delete-columns-to-make-sorted) |
 ## Breadth-First Search
 |  |
