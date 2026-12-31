@@ -259,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/AayushN007/Python-Programming/tree/master/0050-powx-n) |
 | [0060-permutation-sequence](https://github.com/AayushN007/Python-Programming/tree/master/0060-permutation-sequence) |
 | [0206-reverse-linked-list](https://github.com/AayushN007/Python-Programming/tree/master/0206-reverse-linked-list) |
+| [0273-integer-to-english-words](https://github.com/AayushN007/Python-Programming/tree/master/0273-integer-to-english-words) |
 | [0486-predict-the-winner](https://github.com/AayushN007/Python-Programming/tree/master/0486-predict-the-winner) |
 | [2094-finding-3-digit-even-numbers](https://github.com/AayushN007/Python-Programming/tree/master/2094-finding-3-digit-even-numbers) |
 ## String
@@ -296,6 +297,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0227-basic-calculator-ii](https://github.com/AayushN007/Python-Programming/tree/master/0227-basic-calculator-ii) |
 | [0242-valid-anagram](https://github.com/AayushN007/Python-Programming/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/AayushN007/Python-Programming/tree/master/0257-binary-tree-paths) |
+| [0273-integer-to-english-words](https://github.com/AayushN007/Python-Programming/tree/master/0273-integer-to-english-words) |
 | [0290-word-pattern](https://github.com/AayushN007/Python-Programming/tree/master/0290-word-pattern) |
 | [0344-reverse-string](https://github.com/AayushN007/Python-Programming/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/AayushN007/Python-Programming/tree/master/0345-reverse-vowels-of-a-string) |
@@ -404,6 +406,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/AayushN007/Python-Programming/tree/master/0189-rotate-array) |
 | [0227-basic-calculator-ii](https://github.com/AayushN007/Python-Programming/tree/master/0227-basic-calculator-ii) |
 | [0258-add-digits](https://github.com/AayushN007/Python-Programming/tree/master/0258-add-digits) |
+| [0273-integer-to-english-words](https://github.com/AayushN007/Python-Programming/tree/master/0273-integer-to-english-words) |
 | [0412-fizz-buzz](https://github.com/AayushN007/Python-Programming/tree/master/0412-fizz-buzz) |
 | [0470-implement-rand10-using-rand7](https://github.com/AayushN007/Python-Programming/tree/master/0470-implement-rand10-using-rand7) |
 | [0478-generate-random-point-in-a-circle](https://github.com/AayushN007/Python-Programming/tree/master/0478-generate-random-point-in-a-circle) |
