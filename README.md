@@ -175,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0071-simplify-path](https://github.com/AayushN007/Python-Programming/tree/master/0071-simplify-path) |
 | [0084-largest-rectangle-in-histogram](https://github.com/AayushN007/Python-Programming/tree/master/0084-largest-rectangle-in-histogram) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/AayushN007/Python-Programming/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0227-basic-calculator-ii](https://github.com/AayushN007/Python-Programming/tree/master/0227-basic-calculator-ii) |
 | [0682-baseball-game](https://github.com/AayushN007/Python-Programming/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/AayushN007/Python-Programming/tree/master/0844-backspace-string-compare) |
 | [1021-remove-outermost-parentheses](https://github.com/AayushN007/Python-Programming/tree/master/1021-remove-outermost-parentheses) |
@@ -291,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/AayushN007/Python-Programming/tree/master/0179-largest-number) |
 | [0205-isomorphic-strings](https://github.com/AayushN007/Python-Programming/tree/master/0205-isomorphic-strings) |
 | [0212-word-search-ii](https://github.com/AayushN007/Python-Programming/tree/master/0212-word-search-ii) |
+| [0227-basic-calculator-ii](https://github.com/AayushN007/Python-Programming/tree/master/0227-basic-calculator-ii) |
 | [0242-valid-anagram](https://github.com/AayushN007/Python-Programming/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/AayushN007/Python-Programming/tree/master/0257-binary-tree-paths) |
 | [0290-word-pattern](https://github.com/AayushN007/Python-Programming/tree/master/0290-word-pattern) |
@@ -399,6 +401,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0171-excel-sheet-column-number](https://github.com/AayushN007/Python-Programming/tree/master/0171-excel-sheet-column-number) |
 | [0172-factorial-trailing-zeroes](https://github.com/AayushN007/Python-Programming/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/AayushN007/Python-Programming/tree/master/0189-rotate-array) |
+| [0227-basic-calculator-ii](https://github.com/AayushN007/Python-Programming/tree/master/0227-basic-calculator-ii) |
 | [0412-fizz-buzz](https://github.com/AayushN007/Python-Programming/tree/master/0412-fizz-buzz) |
 | [0470-implement-rand10-using-rand7](https://github.com/AayushN007/Python-Programming/tree/master/0470-implement-rand10-using-rand7) |
 | [0478-generate-random-point-in-a-circle](https://github.com/AayushN007/Python-Programming/tree/master/0478-generate-random-point-in-a-circle) |
