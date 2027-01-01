@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/AayushN007/Python-Programming/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/AayushN007/Python-Programming/tree/master/0057-insert-interval) |
 | [0063-unique-paths-ii](https://github.com/AayushN007/Python-Programming/tree/master/0063-unique-paths-ii) |
+| [0064-minimum-path-sum](https://github.com/AayushN007/Python-Programming/tree/master/0064-minimum-path-sum) |
 | [0084-largest-rectangle-in-histogram](https://github.com/AayushN007/Python-Programming/tree/master/0084-largest-rectangle-in-histogram) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/AayushN007/Python-Programming/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/AayushN007/Python-Programming/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
@@ -151,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/AayushN007/Python-Programming/tree/master/0042-trapping-rain-water) |
 | [0062-unique-paths](https://github.com/AayushN007/Python-Programming/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/AayushN007/Python-Programming/tree/master/0063-unique-paths-ii) |
+| [0064-minimum-path-sum](https://github.com/AayushN007/Python-Programming/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/AayushN007/Python-Programming/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/AayushN007/Python-Programming/tree/master/0072-edit-distance) |
 | [0087-scramble-string](https://github.com/AayushN007/Python-Programming/tree/master/0087-scramble-string) |
@@ -223,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/AayushN007/Python-Programming/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/AayushN007/Python-Programming/tree/master/0054-spiral-matrix) |
 | [0063-unique-paths-ii](https://github.com/AayushN007/Python-Programming/tree/master/0063-unique-paths-ii) |
+| [0064-minimum-path-sum](https://github.com/AayushN007/Python-Programming/tree/master/0064-minimum-path-sum) |
 | [0212-word-search-ii](https://github.com/AayushN007/Python-Programming/tree/master/0212-word-search-ii) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/AayushN007/Python-Programming/tree/master/2022-convert-1d-array-into-2d-array) |
 ## Simulation
