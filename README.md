@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0149-max-points-on-a-line](https://github.com/AayushN007/Python-Programming/tree/master/0149-max-points-on-a-line) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/AayushN007/Python-Programming/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0152-maximum-product-subarray](https://github.com/AayushN007/Python-Programming/tree/master/0152-maximum-product-subarray) |
+| [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/AayushN007/Python-Programming/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0179-largest-number](https://github.com/AayushN007/Python-Programming/tree/master/0179-largest-number) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/AayushN007/Python-Programming/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0189-rotate-array](https://github.com/AayushN007/Python-Programming/tree/master/0189-rotate-array) |
@@ -549,6 +550,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/AayushN007/Python-Programming/tree/master/0069-sqrtx) |
+| [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/AayushN007/Python-Programming/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0528-random-pick-with-weight](https://github.com/AayushN007/Python-Programming/tree/master/0528-random-pick-with-weight) |
 | [0611-valid-triangle-number](https://github.com/AayushN007/Python-Programming/tree/master/0611-valid-triangle-number) |
 | [0710-random-pick-with-blacklist](https://github.com/AayushN007/Python-Programming/tree/master/0710-random-pick-with-blacklist) |
